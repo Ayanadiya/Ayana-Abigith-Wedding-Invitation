@@ -27,6 +27,23 @@ a:hover{color:#1f6468;}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;}
 .tog{flex:1;min-height:50px;padding:0 18px;border:1.5px solid rgba(74,77,28,.55);border-radius:999px;background:rgba(255,255,255,.6);color:#4a4d1c;font:500 14px/1.2 'Jost',system-ui,sans-serif;cursor:pointer;transition:background .4s ease,color .4s ease,box-shadow .4s ease;}
 .tog[aria-pressed="true"]{background:#1f6468;color:#fcf5e8;border-color:#1f6468;box-shadow:0 12px 22px -14px rgba(31,100,104,.8);}
+.music-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 80;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border-radius: 50%;
+  background: #fffaf0;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px -10px rgba(74,77,28,.7);
+}
+main + .music-toggle {
+  bottom: 74px;
+}
 .step{width:50px;height:50px;border:1.5px solid rgba(74,77,28,.55);border-radius:50%;background:rgba(255,255,255,.7);color:#4a4d1c;font:500 21px/1 'Jost',system-ui,sans-serif;cursor:pointer;transition:background .35s ease,color .35s ease,transform .35s ease;}
 .step:hover{background:#1f6468;color:#fcf5e8;transform:scale(1.06);}
 .petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:60;}

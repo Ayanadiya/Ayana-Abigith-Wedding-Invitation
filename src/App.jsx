@@ -17,8 +17,8 @@ export default function App() {
   return (
     <div style={{ position: 'relative', minHeight: '100vh', background: '#fcf5e8', color: '#4a4d1c', overflowX: 'clip' }}>
       {view === 'invitation' && <Petals />}
-      {music.started && <MusicButton on={music.on} onToggle={music.toggle} />}
       {view === 'welcome' ? <Welcome onOpen={music.start} onDone={enterInvitation} /> : <Invitation />}
+      {music.started && <MusicButton on={music.on} onToggle={music.toggle} />}
     </div>
   );
 }
